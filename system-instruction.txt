@@ -33,3 +33,5 @@ android app
 29. in settings at the last put which SPECIFICATION was used
 30. The ai need to go on internet and search latest , popular , open source and actively maintained specifications for all of this and implement it in the app . DO NOT implement anything if their is no specification for it also DO NOT implement any 3rd party stuff like netflix and youtube options etc... you WILL ONLY implement SPECIFICATIONS
 31. make a option in settings to lock the app and unlock it using biometric and pin and after how much time you want to lock again , it is a optional feature not mandatory
+32. Implement an Android Quick Settings Tile according to the app , use common sense and ask will a human will use it and if the answer is yes then implement it , maximum must be 3
+
