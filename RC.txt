@@ -1,0 +1,22 @@
+App name - RC
+Purpose - Universal remote controller for everything but focusing more on tv and some extra features which make sense in this kind of app
+
+Architecture - Using android as the sender and other end as receiver mainly but not necessary
+
+    Android App -> usb type c , wifi and hotspot , wifi aware , wifi direct , bluetooth -> Main -
+                                                                                               Phone and Tablets [Android , Linux]    
+                                                                                               Computer [Linux , Android , Windows , Mac]
+                                                                                               Tv [Android/Google tv]
+                                                                                               Browser on above platforms [Firefox , Chrome]
+                                                                                               Drones
+
+                                                                                           Extra -
+                                                                                               Fcast [Send and Receive everything that is supported both in android app]
+                  Input type -> Mouse and Keyboard , Trackpad
+                                Remote controller
+                                Game pad and controller , Joystick
+                                Drone controller
+   
+   The ai need to go on internet and search latest , popular , open source and actively maintained specifications for all of this and implement it in the app . DO NOT implement anything if their is no specification for it also DO NOT implement any 3rd party stuff like netflix and youtube options in remote controller etc... you WILL ONLY implement SPECIFICATIONS
+                                                                                           
+                                                                                           
