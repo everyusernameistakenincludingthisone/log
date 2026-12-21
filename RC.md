@@ -60,7 +60,9 @@ Solve these problems in the app
 
 12. read the system prompt / system instruction and implement the app design , language and framework chosen etc... use common sense
 
-13. clean unused code , look for virus and malware , find bugs and vulnerability and fix them through the codebase , test the app and create a LATEST action and put the app in releases 
+13. clean unused code , look for virus and malware , find bugs and vulnerability and fix them through the codebase , test the app and create a LATEST action and put the app in releases
+
+14. make sure the app is 100% compliant to every SPECIFICATION used 
 
 
                                                                                               
