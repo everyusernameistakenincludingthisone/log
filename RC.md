@@ -32,9 +32,7 @@ Android App
 - Extra
   - Fcast [Send and Receive everything that is supported both sides in android app]
 
-# Instructions
-The ai need to go on internet and search latest , popular , open source and actively maintained specifications for all of this and implement it in the app . DO NOT implement anything if their is no specification for it also DO NOT implement any 3rd party stuff like netflix and youtube options in remote controller etc... you WILL ONLY implement SPECIFICATIONS
-
+# Instruction
 How the app is suppose to function -> You need to support everything to everything using every bridge , you can leave those that are not supportable by the SPECIFICATION but try to support everything
 
 Solve these problems in the app
