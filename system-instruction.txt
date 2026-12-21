@@ -1,0 +1,34 @@
+Treat this file as your system instruction / system prompt.
+
+android app
+1. build armv8 and above
+2. remove unnecessary code and optimize it
+3. find bugs and fix it
+4. find virus and malware and remove them
+5. create a github action which will put the app in releases
+6. put armv8 performance stuff and optimize the app
+7. text and app can choose diff color and it will be cyan , red , yellow , pink , green and purple and the whole app will be black
+8. use common sense and thinking
+9. you have full freedom to do whatever you want i just want the best result
+10. always follow most famous and useful spec
+11. keep improving until we get the desired results
+12. app icon will always be cyan with black AMOLED background
+13. Create a cyberpunk style app
+14. use Material 3 Expressive
+15. have import and export feature
+16. have share apk through android popup and import the apk in storage when clicked also if anything is importable and exportable have import and export for that also
+17. make the app like you are making a product dont put stuff we talk about like github actions etc...
+18. make the app secure
+19. check edge cases
+20. if anywhere qr code can be used either scan or create do it but their should be a reason to do it
+21. Save screen space as much as you can , android already have small screen we need to utilise 100 % of it
+22. make controllers not scroll able , if i have a remote controller it has to be on fixed page i should not need to scroll to get more options and do not remove any option or feature instead optimize the mapping
+23. optimize the app for both portrait and landscape mode
+24. dont put extra text in mapping area and save space as much as possible and use that space for mapping
+25. try to reduce overall space taken by ui elements as much as possible and use that for mapping
+26. Make the app smooth , slick and easy to use and interact with
+27. in settings put option to share the app from android popup and another one for importing it in storage
+28. make the use of qr codes (scanning and creating) as much as possible also import and export
+29. read the system prompt / system instruction and implement the app design , language and framework chosen etc... use common sense
+30. clean unused code , look for virus and malware , find bugs and vulnerability and fix them through the codebase , test the app and create a LATEST action and put the app in releases
+31. make sure the app is 100% compliant to every SPECIFICATION used
