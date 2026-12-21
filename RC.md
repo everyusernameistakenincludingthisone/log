@@ -42,6 +42,7 @@ Solve these problems in the app
 4. try to reduce overall space taken by ui elements as much as possible and use that for mapping
 5. put guide in the app for how to use input devices , how to connect to output devices and from which bridges they can connect to and how
 6. in settings at the last put which SPECIFICATION was used and which input , output and bridges use that SPECIFICATION
+7. Follow all of the points in https://github.com/everyusernameistakenincludingthisone/log/blob/main/system-instruction.txt , if you cant access it then ask the data but do not continue without reading it , this is very important
 
 
                                                                                               
