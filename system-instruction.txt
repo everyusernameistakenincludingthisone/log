@@ -31,3 +31,4 @@ android app
 27. clean unused code , look for virus and malware , find bugs and vulnerability and fix them through the codebase , test the app and create a LATEST action and put the app in releases
 28. make sure the app is 100% compliant to every SPECIFICATION used
 29. in settings at the last put which SPECIFICATION was used
+30. The ai need to go on internet and search latest , popular , open source and actively maintained specifications for all of this and implement it in the app . DO NOT implement anything if their is no specification for it also DO NOT implement any 3rd party stuff like netflix and youtube options etc... you WILL ONLY implement SPECIFICATIONS
