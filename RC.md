@@ -37,7 +37,7 @@ How the app is suppose to function -> You need to support everything to everythi
 
 Solve these problems in the app
 1. make controllers not scroll able , if i have a remote controller it has to be on fixed page i should not need to scroll to get more options and do not remove any option or feature instead optimize the mapping
-2. other then portrait make another option in full screen landscape mode for every input device where the background is black and we can unlock , put the elements where we want and lock again also when we re open the app the mapping should not reset also we can swipe and change the input type while staying in this mode
+2. other then portrait make another option in full screen landscape mode for every input device where the background is black and we can unlock , put the elements where we want and lock again also when we re open the app the mapping should not reset also we can swipe and change the input type while staying in this mode also the edit bar should hide automatically and we need to swipe to get that bar again to protect from misclick and not getting in the way of using the mapping
 3. dont put extra text in mapping area and save space as much as possible and use that space for mapping
 4. try to reduce overall space taken by ui elements as much as possible and use that for mapping
 5. put guide in the app for how to use input devices , how to connect to output devices and from which bridges they can connect to and how
