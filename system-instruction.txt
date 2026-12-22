@@ -36,4 +36,5 @@ android app
 32. Implement an Android Quick Settings Tile according to the app , use common sense and ask will a human will use it and if the answer is yes then implement it , maximum must be 3
 33. although not required but a option for battery saver will be helpfull , put it where applicable 
 33. make the app for all kind of screens including foldable
+34. Implement an App-Wide Emergency Kill Switch accessible via a Quick Settings Tile, persistent foreground notification button, and in-app panic button
 
