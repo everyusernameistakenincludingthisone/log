@@ -2,13 +2,31 @@
 R Hub
 
 # Purpose
-It is a reticulum interface app whose job is to connect reticulum apps to internet, wifi etc... using reticulum shared instance
+It is a all in 1 reticulum app for average joe and not for tech nerds which is 100% SPECIFICATION compliant
+
+# Architecture
+Backend - Prns [https://reticulum.rs/]
+Support all interfaces
+
+- Hamburger menu
+  - Lxmf
+  - Lxst
+  - Nomadnet
+  - Rrc
+  - Announcement
+  - Maps
+  - Tools [all Build in prns tools]
+  - Network map
+  - Profile
+  - Settings [all settings that does not go in hamburger menu options goes in settings]
 
 # Instruction
-1. we are going to use prns for backend https://reticulum.rs/
-2. reticulum is know to take a lot of battery so our goal is to make this app battery efficient 
-3. we are going to support all interfaces that are in prns
-4. don't by default turn on reticulum share instance just because it's build for it , only user will enable it
+1. reticulum is know to take a lot of battery so our goal is to make this app battery efficient
+2. implement lxmf and lxst both as a chat app , they both compliment each other and also implement them as their separate spaces
+3. Have all the modern features that a normal browser has like chrome and firefox for nomadnet and Focus on security the most
+4. i want you to implement everything that you can possibly implement in a way that is actually useful and not just implement for the sake of implementing
+5. have multiple options for stuff like multiple identities , propagation nodes , interface nodes , rrc etc...
+6. i want you to also support creating , deleting , editing , importing and exporting etc... in chats , rrc etc... like make it as a tool but make it so its easy for people to use 
 7. Follow all of the points in https://github.com/everyusernameistakenincludingthisone/log/blob/main/system-instruction.txt , if you cant access it then ask the data but do not continue without reading it , this is very important
 
 
