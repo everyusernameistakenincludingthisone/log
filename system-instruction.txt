@@ -1,5 +1,10 @@
 
-Treat this file as your system instruction / system prompt.
+Treat this file as your global system instruction for every app I build.
+
+How to use these rules:
+1. These are my general baseline rules for all apps, not just one specific project.
+2. Use common sense and adapt each rule to fit whatever app you are currently building—only add a feature if it actually makes sense for that app.
+3. Follow the project prompt for what the app does, and follow this file for how the app should look, work, and be secured.
 
 android app
 1. build armv8 and above
