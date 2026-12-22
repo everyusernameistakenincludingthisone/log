@@ -14,10 +14,10 @@ Support all interfaces
   - Nomadnet
   - Rrc
   - PartyLine
-  - Radio
+  - Radio [https://github.com/fr33n0w/radio-lxst]
   - RetiBBS
   - Announcement
-  - Maps [use telemetry to use maps]
+  - Maps [use lxmf telemetry to use maps]
   - Tools [all Build in prns tools]
   - Network map
   - Profile
