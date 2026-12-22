@@ -32,7 +32,8 @@ Support all interfaces
 6. i want you to also support creating , deleting , editing , importing and exporting etc... in chats , rrc etc... like make it as a tool but make it so its easy for people to use
 7. Give a option to create stuff in diff options like rrc hubs etc... the whole app is for consuming i also want to create
 8. https://meshchatx.com/interfaces use this for creating a list of intrfaces and make it so if i click on set up it auto setup that interface also it gets updated automatically
-9. Follow all of the points in https://github.com/everyusernameistakenincludingthisone/log/blob/main/system-instruction.txt , if you cant access it then ask the data but do not continue without reading it , this is very important
+9. make everything depend on everything , integrate everything into each other and create a unified experience
+10. Follow all of the points in https://github.com/everyusernameistakenincludingthisone/log/blob/main/system-instruction.txt , if you cant access it then ask the data but do not continue without reading it , this is very important
 
 
                                                                                               
