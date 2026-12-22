@@ -33,7 +33,7 @@ Android App
   - Fcast [Send and Receive everything that is supported both sides in android app]
   - Torrent [BitTorrent]
   - I2p Torrent [from i2cp and i2p java]
-  - mpv 
+  - mpv [You DO NOT need to follow SPECIFICATION while implementing mpv, except mpv EVERYTHING has to follow SPECIFICATION]
 
 # Instruction
 How the app is suppose to function -> You need to support everything to everything using every bridge , you can leave those that are not supportable by the SPECIFICATION but try to support everything
