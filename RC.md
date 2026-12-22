@@ -32,7 +32,7 @@ Android App
 - Extra
   - Fcast [Send and Receive everything that is supported both sides in android app]
   - Torrent [BitTorrent]
-  - I2p Torrent [from i2cp and i2p java]
+  - I2p Torrent [from i2pd and i2p java]
   - mpv [You DO NOT need to follow SPECIFICATION while implementing mpv, except mpv EVERYTHING has to follow SPECIFICATION]
 
 # Instruction
