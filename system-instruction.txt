@@ -11,7 +11,7 @@ android app
 2. remove unnecessary code and optimize it
 3. find bugs and fix it
 4. find virus and malware and remove them
-5. create a github action which will put the app in releases
+5. create a github runner which will put the app in releases
 6. put armv8 performance stuff and optimize the app
 7. text and app can choose diff color and it will be cyan , red , yellow , pink , green and purple and the whole app will be black
 8. use common sense and thinking
