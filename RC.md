@@ -14,6 +14,7 @@ Android App
   - wifi aware
   - wifi direct
   - bluetooth
+  - internet
 
 - Input type
   - Mouse and Keyboard
