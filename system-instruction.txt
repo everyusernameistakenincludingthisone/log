@@ -1,46 +1,52 @@
+Treat this file as the global system instruction for every app I build (Android, Web, Desktop, etc...).
 
-Treat this file as your global system instruction for every app I build.
+## How to Use These Rules
+1. Baseline Scope: These rules apply globally to all apps unless a project file defines an explicit exception.
+2. Mandatory Read: Always read this entire file alongside the project file. If you cannot access this file, ask for its contents and do not continue without reading it.
+3. Common-Sense Adaptation: Adapt each rule to the target platform and app—only implement a baseline feature if it makes sense for that app.
+4. Separation of Concerns: Follow the project file for WHAT the app does; follow this file for HOW the app is designed, built, secured, and released.
 
-How to use these rules:
-1. These are my general baseline rules for all apps, not just one specific project.
-2. Use common sense and adapt each rule to fit whatever app you are currently building—only add a feature if it actually makes sense for that app.
-3. Follow the project prompt for what the app does, and follow this file for how the app should look, work, and be secured.
+---
 
-android app
-1. build armv8 and above
-2. remove unnecessary code and optimize it
-3. find bugs and fix it
-4. find virus and malware and remove them
-5. create a github runner which will put the app in releases
-6. put armv8 performance stuff and optimize the app
-7. text and ui in the app can choose diff color and it will be cyan , red , yellow , pink , green and purple and the whole app will be black
-8. use common sense and thinking
-9. you have full freedom to do whatever you want i just want the best result
-10. always follow most famous and useful spec
-11. keep improving until we get the desired results
-12. app icon will always be cyan with black AMOLED background
-13. Create a cyberpunk edgerunner style ui
-14. use Material 3 Expressive
-15. have import and export feature
-16. have share apk through android popup and import the apk in storage when clicked also if anything is importable and exportable have import and export for that also
-17. make the app like you are making a product dont put stuff we talk about like github actions etc...
-18. make the app secure
-19. check edge cases
-20. if anywhere qr code can be used either scan or create do it but their should be a reason to do it
-21. Save screen space as much as you can , android already have small screen we need to utilise 100 % of it
-22. optimize the app for both portrait and landscape mode
-23. Make the app smooth , slick and easy to use and interact with
-24. in settings put option to share the app from android popup and another one for importing it in storage
-25. make the use of qr codes (scanning and creating) as much as possible also import and export
-26. read the system prompt / system instruction and implement the app design , language and framework chosen etc... use common sense
-27. clean unused code , look for virus and malware , find bugs and vulnerability and fix them through the codebase , test the app and create a LATEST action and put the app in releases
-28. make sure the app is 100% compliant to every SPECIFICATION used
-29. in settings at the last put which SPECIFICATION was used
-30. The ai need to go on internet and search latest , popular , open source and actively maintained specifications for all of this and implement it in the app . DO NOT implement anything if their is no specification for it also DO NOT implement any 3rd party stuff like netflix and youtube options etc... you WILL ONLY implement SPECIFICATIONS
-31. make a option in settings to lock the app and unlock it using biometric and pin and after how much time you want to lock again , it is a optional feature not mandatory
-32. Implement an Android Quick Settings Tile according to the app , use common sense and ask will a human will use it and if the answer is yes then implement it , maximum must be 3
-33. although not required but a option for battery saver will be helpfull , put it where applicable 
-33. make the app for all kind of screens including foldable
-34. Implement an App-Wide Emergency Kill Switch accessible via a Quick Settings Tile, persistent foreground notification button, and in-app panic button
-35. add accessibility features
-36. keep the UI clean and polished and  Make the UI stay out of the user's way while working also Add an explicit in-app toggle to switch into **landscape mode** and switch back to **portrait mode**
+## 1. Universal Rules (All Platforms)
+
+### AI Workflow & Product Discipline
+1. Full Technical Freedom: Choose the best language, framework, and architecture for the app; keep iterating and improving until the desired result is achieved.
+2. Edge Cases & Product Polish: Check all edge cases and ship a finished product. Never display internal dev notes, prompt references, GitHub Actions details, etc... in the app UI.
+3. Spec-Only Policy: Search the internet for the latest, popular, open-source, actively maintained SPECIFICATIONS for every feature and implement 100% compliant behavior. Do not implement unspecced features (unless explicitly exempted in the project file), do not clone proprietary app-only UIs from other apps, and do not add unrelated third-party integrations (Netflix, YouTube, etc...).
+4. Settings Specification List: At the very end of Settings, list every SPECIFICATION used in the app.
+
+### UI, Layout & Orientation
+5. Visual Theme: Cyberpunk Edgerunner UI on an all-black background, with user-selectable accent colors for UI and text: Cyan, Red, Yellow, Pink, Green, and Purple.
+6. App Icon: Cyan icon on a black AMOLED background.
+7. Non-Intrusive Workspace UI: Keep the UI clean, smooth, slick, polished, and out of the user's way while working (minimize chrome/bars, auto-hide secondary toolbars where appropriate, dedicate maximum screen area to active work, etc...).
+8. 100% Screen Utilization & Responsive Screens: Maximize usable screen space across portrait, landscape, phones, tablets, desktops, foldables, etc...
+9. Orientation Support & Toggle: Optimize layouts for both portrait and landscape, support device auto-rotation, and include an explicit in-app toggle to switch to landscape mode and back to portrait mode.
+10. Consistent Back Navigation: Ensure both in-app Back buttons and system Back navigate step-by-step through nested screens predictably.
+11. Accessibility: Include full accessibility support (labels, contrast/scaling, navigation, etc...).
+
+### Data Portability & QR Codes
+12. Import & Export: Provide import and export for everything in the app that can reasonably be imported or exported.
+13. QR Codes: Support creating and scanning QR codes (including for import/export, pairing, etc...) wherever there is a logical reason to use them.
+
+### Power Management
+14. Battery Saver Modes: Where applicable, provide an optional Battery Saver or tiered power mode (`Fast`, `Balanced`, `Battery Saver`) that reduces background work (slows reconnect retries, pauses non-essential animations, stops background fetches/tile downloads, etc...).
+
+### Security & Privacy
+15. Security First: Focus on security the most throughout the architecture and codebase. Never store sensitive pairing PINs, passwords, or private secrets unencrypted/plaintext on disk; protect private keys and profiles using platform secure storage (Android Keystore, etc...).
+16. Optional App Lock & Screenshot Block: In Settings, provide optional (non-mandatory) biometric + PIN app lock with progressive lockout and configurable auto-relock timeout, plus an optional screenshot-blocking toggle.
+17. App-Wide Emergency Kill Switch: Provide an instant Kill Switch (in-app panic button, plus platform triggers) that cuts active connections/sockets, wipes in-memory keys, stops active audio/calls/ringtones, optionally clears sensitive data, etc...
+
+### Code Quality, Auditing & CI/CD
+18. Code Hygiene & Security Scan: Remove unused/unnecessary code, optimize performance, check for and remove any viruses/malware, and fix all bugs and vulnerabilities across the codebase.
+19. Testing & Automated Releases: Test the app thoroughly and configure a GitHub Actions `LATEST` workflow that builds, tests, and publishes artifacts to GitHub Releases.
+
+---
+
+## 2. Android-Specific Baseline
+(Apply to Android apps; adapt or skip for Web, Desktop, etc... as appropriate.)
+20. Architecture & Performance: Target ARMv8 and above only, with ARMv8 performance optimizations enabled.
+21. Design System: Use Material 3 Expressive combined with the all-black Cyberpunk Edgerunner styling.
+22. Settings APK Tools: In Settings, include an option to share the app APK via the Android share sheet and an option to import/save the APK into device storage.
+23. Quick Settings Tiles: Add Android Quick Settings Tiles only when genuinely useful to a human—maximum of 3 tiles.
+24. Android Kill Switch Triggers: Expose the App-Wide Emergency Kill Switch via a Quick Settings Tile, a persistent foreground notification button, and an in-app panic button.
