@@ -43,4 +43,4 @@ android app
 33. make the app for all kind of screens including foldable
 34. Implement an App-Wide Emergency Kill Switch accessible via a Quick Settings Tile, persistent foreground notification button, and in-app panic button
 35. add accessibility features
-36. keep the UI clean and polished
+36. keep the UI clean and polished and  Make the UI stay out of the user's way while working also Add an explicit in-app toggle to switch into **landscape mode** and switch back to **portrait mode**
