@@ -43,8 +43,7 @@ Treat this file as the global system instruction for every app I build (Android,
 
 ---
 
-## 2. Android-Specific Baseline
-(Apply to Android apps; adapt or skip for Web, Desktop, etc... as appropriate.)
+## 2. Android-Specific Baseline (Apply to Android apps; adapt or skip for Web, Desktop, etc... as appropriate.)
 20. Architecture & Performance: Target ARMv8 and above only, with ARMv8 performance optimizations enabled.
 21. Design System: Use Material 3 Expressive combined with the all-black Cyberpunk Edgerunner styling.
 22. Settings APK Tools: In Settings, include an option to share the app APK via the Android share sheet and an option to import/save the APK into device storage.
