@@ -19,7 +19,7 @@ android app
 10. always follow most famous and useful spec
 11. keep improving until we get the desired results
 12. app icon will always be cyan with black AMOLED background
-13. Create a cyberpunk style app
+13. Create a cyberpunk edgerunner style ui
 14. use Material 3 Expressive
 15. have import and export feature
 16. have share apk through android popup and import the apk in storage when clicked also if anything is importable and exportable have import and export for that also
