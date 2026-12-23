@@ -16,6 +16,7 @@ Uses Android mainly as the sender and the other device as the receiver, with two
 - Wi-Fi Aware
 - Wi-Fi Direct
 - Bluetooth
+- NFC
 - Internet (for input devices to connect to output devices)
 
 ## Input Types
