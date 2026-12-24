@@ -2,6 +2,10 @@
 system imstruction
 this is in universal list give a option for ai to connect to stuff in appp using stuff like mcp but cant implent right now also a toogle to enable and disable it .
 
+add option to block screenshot and screen recording 
+all the tabs in the app should be movable
+make apk swipe from side friendly 
+
 rc
 home control protocls later in life
 data transfer and , light , sound , wave , color , qr  etc... later
