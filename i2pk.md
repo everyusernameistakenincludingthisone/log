@@ -9,4 +9,5 @@ An Android background I2P router for Android I2P apps, paired with a built-in pr
 
 # App-Specific Requirements
 1. Background I2P Router Service: Run a background router service for Android I2P apps to connect through.
-2. Modern Private `.i2p` Browser: Built-in private browser with all standard modern browser features expected in Chrome, Firefox, etc..., strictly isolated to `.i2p` routing with zero clearnet leaks.
+2. YOU ARE SUPPOSE TO RUN THE ROUTER YOU ARE THE ROUTER APP , OTHER APPS WILL CONNECT TO YOUR ROUTER APP AND ACCESS I2P
+3. Modern Private `.i2p` Browser: Built-in private browser with all standard modern browser features expected in Chrome, Firefox, etc..., strictly isolated to `.i2p` routing with zero clearnet leaks.
