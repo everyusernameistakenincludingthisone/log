@@ -7,6 +7,7 @@ all the tabs in the app should be movable
 make apk swipe from side friendly 
 other then qr nfc and quick share as well
 if you are working with hud put the edit bar or bar on top of elements soo it does not complicate editing hud
+if bin not available for a lib like i2p build implentation from ground up
 
 rc
 home control protocls later in life
