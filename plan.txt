@@ -2,6 +2,9 @@ search for bugs in the entire codebase and fix it , optimize , clean code , and 
 
  make the app icon small after installing it got zoomed in
 
+ personal
+ i want you to make a personal website for me and have animations and objects according to theme like make it the best you can have 3d stuff in it like show your creativity , fix the mistakes and dont remove jokes and stuff . make it the best and use this image it represts me also read everything , it is going to be a github page in github pages repo
+
 make file for apps 
 ME
 rc
