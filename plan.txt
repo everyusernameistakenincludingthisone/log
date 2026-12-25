@@ -5,6 +5,8 @@ this is in universal list give a option for ai to connect to stuff in appp using
 add option to block screenshot and screen recording 
 all the tabs in the app should be movable
 make apk swipe from side friendly 
+other then qr nfc and quick share as well
+if you are working with hud put the edit bar or bar on top of elements soo it does not complicate editing hud
 
 rc
 home control protocls later in life
