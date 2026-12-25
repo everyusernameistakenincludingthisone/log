@@ -1,5 +1,7 @@
 search for bugs in the entire codebase and fix it , optimize , clean code , and put arm v8 optimization , create latest runner and i have not put alias in signed release so look into that and improve because after this its going to be available to consumers so no mistakes
 
+ make the app icon small after installing it got zoomed in
+
 make file for apps 
 ME
 rc
