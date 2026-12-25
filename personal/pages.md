@@ -1,3 +1,5 @@
+This is for ai -  i want you to make a personal website for me and have animations and objects and intractive stuff according to theme like make it the best you can have 3d stuff in it like show your creativity , fix the mistakes and dont remove jokes and stuff . make it the best and use this image it represts me also read everything , it is going to be a github page in github pages repo
+
 I am Agent.69 and this is my personal website, here i keep the history of my projects and stuff so look around also always thriving for perfection , nothing is more important in life then perfection , perfection is the key to sex , i love perfection i wonder when i am goona get my perfect women 
 
 History of stuff
