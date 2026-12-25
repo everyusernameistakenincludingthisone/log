@@ -1,5 +1,5 @@
 # App Name
-I2pk
+I Browser
 
 # System Baseline
 Follow all rules in `system-instruction.txt` (`https://github.com/everyusernameistakenincludingthisone/log/blob/main/system-instruction.txt`). Ask for its contents if inaccessible and do not continue without reading it.
