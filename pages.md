@@ -1,4 +1,4 @@
-I am Agent.69 and this is my personal website, here i keep the history of my projects and stuff so look around 
+I am Agent.69 and this is my personal website, here i keep the history of my projects and stuff so look around also always thriving for perfection , nothing is more important in life then perfection , perfection is the key to sex , i love perfection i wonder when i am goona get my perfect women 
 
 History of stuff
 Made by AI
