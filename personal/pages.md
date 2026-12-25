@@ -3,7 +3,9 @@ This is for ai -  i want you to make a personal website for me and have animatio
 I am Agent.69 and this is my personal website, here i keep the history of my projects and stuff so look around also always thriving for perfection , nothing is more important in life then perfection , perfection is the key to sex , i love perfection i wonder when i am goona get my perfect women 
 
 History of stuff
+
 Made by AI
+
 Dead
 1. i2pk - a i2p android router written in kt from scratch with a easy to use ui , dead beacuse i2pd got a good enough ui now , i think its version 3.0.0 idk i forgot and i2p is not prefect enough for privacy so because it was not perfect i decided to use compute somewhere else
 2. No browser - A nomadnet based reticulum android browser , dead because working on better stuff
@@ -20,6 +22,7 @@ Alive
 
 
 Made by Me
+
 Dead
 1. Calculator in a website - it was the first program i ever wrote fully , proud moment . dead because i lost the files
 3. Scrips in my hacker phase - when i first installed linux which was parrot os i wrote many py scripts , dead because i lost the files
@@ -28,6 +31,7 @@ Dead
 6. N Hub - A nostr mainly signing and payment android app with other stuff like chess , songs , profile , fisp , i2p , relay managment etc... , dead because discovered reticulum and nostr not prefect enough
 
 Made by Both
+
 Dead
 1. Ai Wifu Tui - A tui for running gguf uncensored nsfw text models for wifi talks , it was a experiment i am not a freak just wanted to see the capability of the uncensored models . dead because my hardware is not good enough to own my own wifu . it would be funny to lick gemini's usb type c port , got it (type c port is pussy) electric pussy
 2. Coding Tool - i build a tool which connected the tool running the agent in docker through web and showed me a web interface for giving commands , installing new models , browsing and editing filesystem etc... from any where , put password and chat with my ai , it also had stuff like mcp , skills , persona etc.. but again because of hardware ai was too slow and too dumb to use any tool let alone the environment . dead because i was angery
