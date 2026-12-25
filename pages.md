@@ -1,0 +1,29 @@
+I am Agent.69 and this is my personal website, here i keep the history of my projects and stuff so look around 
+
+History of stuff
+Made by AI
+Dead
+1. i2pk - a i2p android router written in kt from scratch with a easy to use ui , dead beacuse i2pd got a good enough ui now , i think its version 3.0.0 idk i forgot and i2p is not prefect enough for privacy so because it was not perfect i decided to use compute somewhere else
+2. No browser - A nomadnet based reticulum android browser , dead because working on better stuff
+
+Alive
+1. Personal website - the website you are looking this in , i was goona make it myself but web is not prefect enough to give my time
+2. i2p browser - a as tight as a pussy secure android browser for i2p like tor browser because fuckers cant create a simple browser and instead have to use some shitty fdroid browser and then do this and that , its frustrating
+3. Freesurf - a (new freenet) browser for android for surfing the net
+4. RC - A android remote controller for controlling tv , it started as a tv controller but soon added gamepad , dron controller , remote desktop , ir blaster , touchpad and trackpad for controlling desktop etc... for casting facast and 3 others , file manager , mpv , i2p and normal torrenting etc... and more stuff is on the way .
+
+
+
+Made by Me
+Dead
+1. Calculator in a website - it was the first program i ever wrote fully , proud moment . dead because i lost the files
+3. Scrips in my hacker phase - when i first installed linux which was parrot os i wrote many py scripts , dead because i lost the files
+4. Text based game - i made a text based game where every decission gave you either the most ghore ending or the most nsfw ending (written in detail) . the stuff i wrote when i am in flow is crazy like i dont think anyone can write what i write , dead because i lost the files
+5. T Hub - using tor as backend to route all my android traffic through tor for max protection , dead because i dont trust tor anymore and tor vpn is now available officially also not perfect enough
+6. N Hub - A nostr mainly signing and payment android app with other stuff like chess , songs , profile , fisp , i2p , relay managment etc... , dead because discovered reticulum and nostr not prefect enough
+
+Made by Both
+Dead
+1. Ai Wifu Tui - A tui for running gguf uncensored nsfw text models for wifi talks , it was a experiment i am not a freak just wanted to see the capability of the uncensored models . dead because my hardware is not good enough to own my own wifu . it would be funny to lick gemini's usb type c port , got it (type c port is pussy) electric pussy
+2. Coding Tool - i build a tool which connected the tool running the agent in docker through web and showed me a web interface for giving commands , installing new models , browsing and editing filesystem etc... from any where , put password and chat with my ai , it also had stuff like mcp , skills , persona etc.. but again because of hardware ai was too slow and too dumb to use any tool let alone the environment . dead because i was angery
+3. A claw - a android based pocket claw like app using gguf model with skills , persona , roleplay , mcp etc... and accessing the device using android accessibility also talking to other ai by creating a group and working on a project and talking through reticulum shared instance passing small work to each other on android device creating big projects , dead because smart models are too heavy and some problem in our side on rns implementation , i was exhausted so i just deleted it
