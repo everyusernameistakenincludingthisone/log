@@ -2,7 +2,7 @@
 RC
 
 # System Baseline
-Follow all rules in `system-instruction.txt` (`https://github.com/everyusernameistakenincludingthisone/log/blob/main/system-instruction.txt`). Ask for its contents if inaccessible and do not continue without reading it.
+Follow all rules in `system-instruction.txt` (`https://github.com/everyusernameistakenincludingthisone/log/blob/main/system-instruction.md`). Ask for its contents if inaccessible and do not continue without reading it.
 
 # Purpose
 Universal remote controller for everything—focused primarily on TV—along with extra features that make sense in this kind of app, etc...
