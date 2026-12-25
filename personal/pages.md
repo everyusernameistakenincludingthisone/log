@@ -36,5 +36,6 @@ Dead
 
 FAQ
 1. why i use ai for projects - honestly seeing that the stuff that will take days and months to complete can be done withing 48 hr make me feel very sad  in the sense that i cant explain , if i dont use ai i feel sad i can do it myself for sure but when i know that ai can do it quckly and better doing it by myself feels sad because now its a waste of time and you never know when you die so why waste time doing this when i can do other stuff
+2. best programming language - for me its kotlin , has everything and can run everywhere also first class support on android which runs everywhere , for ai its rust because its the one that they most intracted with 
 
 
