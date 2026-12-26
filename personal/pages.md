@@ -11,12 +11,12 @@ Dead
 2. No browser - A nomadnet based reticulum android browser , dead because working on better stuff
 3. EAI - it was a android based all in 1 ai app , every famous tech every famous lib like litertm and gguf and others with hugging face integration and everything vision talk , image , voice everything . dead because shit hardware and i mainly made it for image to image but the lib for image to image models was not available on android
 4. Lite ai - after seeing that google edge ai galarry app can run 2b and 4b models on my device but seeing how shit they have configured the app like if i use skills i have no thinking and vice versa type problems and without thinking models were not using my custom made skills properly so , i made my own version with thinking and all the other stuff and i fix one problem another one popup , i got frustrate and decided to end . i was going to use it for asking hindi numbers into english because i wanted to not counter that sentence of have u gone to school bullshit yes i have gone school retard but i dont leave my fucking and tlak to people to learn hindi number automatically if its not getting use in my day to day life unlike you why it will stay in my fucking mind  how besides if u soo much care about hindi why dont u put your androids language to hindi or make every company write rupees in hindi bitch , first make these happen then talk
-5. Skills website - it was the website for gemma lite rt skills but they dont work properly with the model so deleted  
+5. Skills website - it was the website for gemma lite rt skills but they dont work properly with the model so deleted
+6. Freesurf - a (new freenet) browser for android for surfing the net , dead because its not prefect enough
 
 Alive
 1. Personal website - the website you are looking this in , i was goona make it myself but web is not prefect enough to give my time
 2. i2p browser - a as tight as a pussy secure android browser for i2p like tor browser because fuckers cant create a simple browser and instead have to use some shitty fdroid browser and then do this and that , its frustrating
-3. Freesurf - a (new freenet) browser for android for surfing the net
 4. RC - A android remote controller for controlling tv , it started as a tv controller but soon added gamepad , dron controller , remote desktop , ir blaster , touchpad and trackpad for controlling desktop etc... for casting facast and 3 others , file manager , mpv , i2p and normal torrenting etc... and more stuff is on the way .
 
 
