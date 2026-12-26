@@ -25,3 +25,7 @@ if bin not available for a lib like i2p build implentation from ground up
 rc
 home control protocls later in life
 data transfer and , light , sound , wave , color , qr  etc... later
+reticulum
+
+
+ai
