@@ -17,11 +17,11 @@ scale ui and text seprately
 
 add option to block screenshot and screen recording 
 all the tabs in the app should be movable
-make apk swipe from side friendly 
-other then qr nfc and quick share as well
+make apk swipe from side to go back friendly 
+other then qr add nfc and quick share as well
 if you are working with hud put the edit bar or bar on top of elements soo it does not complicate editing hud
-if bin not available for a lib like i2p build implentation from ground up
-when i say combine / integrate / mix this and this i dont mean take this and make a option of this inside what i mean is integrate them 
+if bin not available for a lib like i2p router build implentation from ground up and dont create a shell before telling this
+when i say combine / integrate / mix this and this i dont mean take this and make a option of this inside what i mean is integrate them into each other
 
 rc
 home control protocls later in life
