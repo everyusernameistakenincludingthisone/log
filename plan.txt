@@ -5,11 +5,10 @@ search for bugs in the entire codebase and fix it , optimize , clean code , and 
 make file for apps 
 ME
 rc
-website
+personal website
 
 AI
 i2p browser
-freenet browser
 
 system imstruction
 this is in universal list give a option for ai to connect to stuff in appp using stuff like mcp but cant implent right now also a toogle to enable and disable it .
