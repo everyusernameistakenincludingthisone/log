@@ -29,4 +29,4 @@ Global baseline rules and file directory for all projects (`Android`, `Web`, `De
 | Asset | Used By | File | GitHub Link |
 | :--- | :--- | :--- | :--- |
 | Phone Ringtone Audio (Incoming Calls) | `reticulum.md` (`RC`) | `cyberpunk_ringtone.mp3` | https://github.com/everyusernameistakenincludingthisone/log/blob/1c4625ba6dd35827e96525e46e67ada4937262a7/rc/cyberpunk_ringtone.mp3 |
-| Profile Image (Agent.69) | `personal-website.md` | `mm.png` | https://github.com/everyusernameistakenincludingthisone/log/blob/main/web-personal/mm.png |
+| Profile Image (Agent.69) | `pages.md` | `mm.png` | https://github.com/everyusernameistakenincludingthisone/log/blob/main/web-personal/mm.png |
