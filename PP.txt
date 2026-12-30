@@ -19,6 +19,7 @@ Cyber cycle - left
 
 
 build by me
+dead
 Learning phase - static websites , c++ , py , c and other lang programs 
 
 build by me and ai
