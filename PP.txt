@@ -14,6 +14,7 @@ data transfer and , light , sound , wave , color , qr  etc... later
 
 ai
 Cyber cycle - left
+rns prns
 
 
 
