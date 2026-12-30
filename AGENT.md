@@ -11,10 +11,10 @@ Global baseline rules for all projects (Android, Web, Desktop, Games, etc...).
 ## Category Files
 | Category | Read When | File | GitHub Link |
 | :--- | :--- | :--- | :--- |
-| Universal Rules | Always | `universal.md` | `[PUT GITHUB LINK HERE]` |
-| Android Baseline | Android / APKs | `android.md` | `[PUT GITHUB LINK HERE]` |
-| Web / Wasm Baseline | Websites / Wasm / Web apps | `web.md` | `[PUT GITHUB LINK HERE]` |
-| Games Baseline | Any game | `games.md` | `[PUT GITHUB LINK HERE]` |
+| Universal Rules | Always | `universal.md` | https://raw.githubusercontent.com/everyusernameistakenincludingthisone/log/refs/heads/main/universal.md |
+| Android Baseline | Android / APKs | `android.md` | https://raw.githubusercontent.com/everyusernameistakenincludingthisone/log/refs/heads/main/android.md |
+| Web / Wasm Baseline | Websites / Wasm / Web apps | `web.md` | https://raw.githubusercontent.com/everyusernameistakenincludingthisone/log/refs/heads/main/web.md |
+| Games Baseline | Any game | `games.md` | https://raw.githubusercontent.com/everyusernameistakenincludingthisone/log/refs/heads/main/games.md |
 
 ## Load Combos
 - Android App: `universal.md` + `android.md`
@@ -26,8 +26,5 @@ Global baseline rules for all projects (Android, Web, Desktop, Games, etc...).
 ## Project Files
 - RC: `[PUT GITHUB LINK HERE]`
 - i2p Browser: `[PUT GITHUB LINK HERE]`
-- Freesurf: `[PUT GITHUB LINK HERE]`
 - Neon Runner: `[PUT GITHUB LINK HERE]`
 - Personal Website: `[PUT GITHUB LINK HERE]`
-- N Hub: `[PUT GITHUB LINK HERE]`
-- I2pk: `[PUT GITHUB LINK HERE]`
