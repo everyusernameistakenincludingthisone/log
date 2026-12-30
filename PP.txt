@@ -14,7 +14,16 @@ data transfer and , light , sound , wave , color , qr  etc... later
 
 ai
 Cyber cycle - left
-rcs
+
+
+
+
+build by me
+Learning phase - static websites , c++ , py , c and other lang programs 
+
+build by me and ai
+dead
+RCS Messenger - tried to build it because normal people around me use google meaanger so i though i can use something private while being on the network but soon relalised i cant win from google without having a rooted device 
 
 
 
