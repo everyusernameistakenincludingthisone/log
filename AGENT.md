@@ -1,10 +1,10 @@
-# AGENT.md — Instruction Router
+# AGENT.md — Master Index & Router
 
-Global baseline rules for all projects (Android, Web, Desktop, Games, etc...).
+Global baseline rules and file directory for all projects (`Android`, `Web`, `Desktop`, `Games`, etc...).
 
 ## How to Use
-1. Global Baseline: Apply everywhere unless a project file defines an explicit exception.
-2. Mandatory Read: Read `universal.md` + matching platform/category file(s) + project file. If inaccessible, ask for contents and stop.
+1. Global Baseline: Apply `universal.md` + required category file(s) everywhere unless the project file defines an explicit exception.
+2. Mandatory Read: Using the tables below, read `universal.md` + the matching category file(s) + the target project file (and any paired module/asset files). If inaccessible, ask for contents and stop.
 3. Critical Thinking: Only implement features with a real-world use case for that specific software type (e.g., no AI/MCP in a password manager, etc...).
 4. Scope Split: Project file = WHAT; instruction files = HOW.
 
@@ -16,15 +16,17 @@ Global baseline rules for all projects (Android, Web, Desktop, Games, etc...).
 | Web / Wasm Baseline | Websites / Wasm / Web apps | `web.md` | https://raw.githubusercontent.com/everyusernameistakenincludingthisone/log/refs/heads/main/web.md |
 | Games Baseline | Any game | `games.md` | https://raw.githubusercontent.com/everyusernameistakenincludingthisone/log/refs/heads/main/games.md |
 
-## Load Combos
-- Android App: `universal.md` + `android.md`
-- Web / Wasm App: `universal.md` + `web.md`
-- Android Game: `universal.md` + `android.md` + `games.md`
-- Web / Playables Game: `universal.md` + `web.md` + `games.md`
-- Cross-Platform Game: `universal.md` + `android.md` + `web.md` + `games.md`
-
 ## Project Files
-- RC: `[PUT GITHUB LINK HERE]`
-- i2p Browser: `[PUT GITHUB LINK HERE]`
-- Neon Runner: `[PUT GITHUB LINK HERE]`
-- Personal Website: `[PUT GITHUB LINK HERE]`
+| Project | Required Categories | File | GitHub Link |
+| :--- | :--- | :--- | :--- |
+| RC (Core) | `universal.md` + `android.md` (+ `reticulum.md` if enabled) | `rc.md` | `[PUT GITHUB LINK HERE]` |
+| RC — Reticulum Module | `universal.md` + `android.md` + `rc.md` | `reticulum.md` | `[PUT GITHUB LINK HERE]` |
+| i2p Browser | `universal.md` + `android.md` | `i2p-browser.md` | `[PUT GITHUB LINK HERE]` |
+| Neon Runner | `universal.md` + `web.md` + `games.md` | `neon-runner.md` | `[PUT GITHUB LINK HERE]` |
+| Personal Website (Agent.69) | `universal.md` + `web.md` | `personal-website.md` | `[PUT GITHUB LINK HERE]` |
+
+## Asset Files
+| Asset | Used By | File | GitHub Link |
+| :--- | :--- | :--- | :--- |
+| Phone Ringtone Audio (Incoming Calls) | `reticulum.md` (`RC`) | `cyberpunk_ringtone.mp3` | `[PUT GITHUB LINK HERE]` |
+| Profile Image (Agent.69) | `personal-website.md` | `[IMAGE FILE]` | `[PUT GITHUB LINK HERE]` |
