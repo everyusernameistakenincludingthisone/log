@@ -20,7 +20,8 @@ Cyber cycle - left
 
 build by me
 dead
-Learning phase - static websites , c++ , py , c and other lang programs 
+Learning phase - static websites , c++ , py , c and other lang programs , dead because lost the files
+custom nixos configs - dead because i wanted the files to be prefect and because of that i got frustrated and stopped using the os alltogether 
 
 build by me and ai
 dead
