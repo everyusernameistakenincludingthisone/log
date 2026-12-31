@@ -18,8 +18,8 @@ data transfer and , light , sound , wave , color , qr  etc... later
 
 
 ai
-Cyber cycle - left
-rns prns
+
+
 
 
 
@@ -39,7 +39,6 @@ neon runner - a web app game made for crazy games where police and jets of tron 
 
 Police chase car race - na
 Cs go - na
-russian roullet
 Apex legend - na
 Tekkan - na
 infinite rub
