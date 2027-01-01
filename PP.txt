@@ -1,6 +1,4 @@
-search for bugs in the entire codebase and fix it , optimize , clean code , and put arm v8 optimization , create latest runner and i have not put alias in signed release so look into that and improve because after this its going to be available to consumers so no mistakes
 
- make the app icon small after installing it got zoomed in
 
  also make the winner who start the new round 
 
@@ -16,27 +14,8 @@ home control protocls later in life
 data transfer and , light , sound , wave , color , qr  etc... later
 
 
-
+own implemtation reticulum
 ai
-
-
-
-
-
-
-build by me
-dead
-Learning phase - static websites , c++ , py , c and other lang programs , dead because lost the files
-custom nixos configs - dead because i wanted the files to be prefect and because of that i got frustrated and stopped using the os alltogether 
-
-build by me and ai
-dead
-RCS Messenger - tried to build it because normal people around me use google meaanger so i though i can use something private while being on the network but soon relalised i cant win from google without having a rooted device 
-neon battle - a android based tron game beased on old tron grid game with modern neon graphics , fcast , web app sharing on local network for other people to play with those who dont have android and wifi , wifi aware , wifi direct, webrtc support so people can join on a hosted party from any medium and play together and ofcourse offline ai mode , dead because it was hard to work with web app and webrtc and party system did not really worked 
-neon runner - a web app game made for crazy games where police and jets of tron legacy style go on 9 trail road to capture me and use their bomb and neon laser which comes from behind the back and another mode to play with 3 or more friends on a race , it was based on tron legacy so unlike old tron the lasers were free to move , but then i had a idea which required rebuilding the wholegame again the 3 rd time before that it was a subway surfer type obstical game and then it became the police one , dead because i got frustrated , it had a working party system though
-
-
-
 Police chase car race - na
 Cs go - na
 Apex legend - na
