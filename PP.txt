@@ -7,6 +7,7 @@ this is in universal list give a option for ai to connect to stuff in appp using
 
 ai to use lib as much as possible instead of building from scratch example if i tell u to use webrtc for a room system use libs instead of building one from scratch 
 fix it idc what you do , do not make just shell implement a working version
+if you making a game you do need to follow theme in universal
 
 
 rc
