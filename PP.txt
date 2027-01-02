@@ -15,8 +15,11 @@ rc
 home control protocls later in life
 data transfer and , light , sound , wave , color , qr  etc... later
 
+alive , made by ai
 prns Phone - a android based app for backend of retiulum using prns for apps like rc using reticulum through reticulum shared instance 
 
+dead , made by me and ai
+gore roulette 
 
 own implemtation reticulum
 ai
